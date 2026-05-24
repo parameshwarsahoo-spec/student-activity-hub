@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Project - Documentation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        code {
+            background-color: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+        pre {
+            background-color: #f4f4f4;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 15px 0;
+        }
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Python Project Documentation</h1>
+        <p>Project documentation and guides</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Project Overview</h2>
+            <p>This project contains multiple Python utilities and applications:</p>
+            <ul>
+                <li><strong>Input Monitor Agent</strong> - Monitors and counts user input characters</li>
+                <li><strong>Prime Test</strong> - Prime number testing utilities</li>
+                <li><strong>Pandas Practice</strong> - Data analysis and manipulation examples</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Getting Started</h2>
+            <ol>
+                <li>Clone the repository</li>
+                <li>Install required dependencies: <code>pip install -r requirements.txt</code></li>
+                <li>Run the scripts: <code>python script_name.py</code></li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Project Structure</h2>
+            <pre>├── input_monitor_agent.py
+├── prime_test.py
+├── Test_prime.py
+├── pandas_practice.ipynb
+├── docs/
+│   └── <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Activity Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <div class="logo">📚</div>
+        <div>
+          <h1>Student Activity Hub</h1>
+          <p>Your campus events, clubs, schedules and admin tools in one place.</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <button data-view="dashboard" class="active">Dashboard</button>
+        <button data-view="activities">Activities</button>
+        <button data-view="clubs">Clubs</button>
+        <button data-view="calendar">Calendar</button>
+        <button data-view="notifications">Notifications</button>
+        <button data-view="profile">Profile</button>
+        <button data-view="admin">Admin</button>
+      </nav>
+    </header>
+
+    <main class="app-main">
+      <section id="view-dashboard" class="view active">
+        <div id="dashboard-content"></div>
+      </section>
+
+      <section id="view-activities" class="view">
+        <div class="panel">
+          <div class="card-header">
+            <div>
+              <h2>Activity listing</h2>
+              <p class="card-subtitle">Find clubs, workshops, competitions and events that match your interests.</p>
+            </div>
+          </div>
+          <div class="filter-bar" style="margin-top: 16px;">
+            <input id="activity-search" type="search" placeholder="Search by activity, organizer, or category" />
+            <div id="activity-filters" class="button-group"></div>
+          </div>
+        </div>
+        <ul class="border-list" id="activity-list" style="margin-top: 16px;"></ul>
+      </section>
+
+      <section id="view-activity-details" class="view">
+        <div id="activity-details"></div>
+      </section>
+
+      <section id="view-clubs" class="view">
+        <div class="panel">
+          <div class="card-header">
+            <div>
+              <h2>Club management</h2>
+              <p class="card-subtitle">Discover clubs, view members, and manage your campus groups.</p>
+            </div>
+          </div>
+          <ul class="border-list" id="club-list" style="margin-top: 16px;"></ul>
+        </div>
+      </section>
+
+      <section id="view-club-details" class="view">
+        <div id="club-details"></div>
+      </section>
+
+      <section id="view-calendar" class="view">
+        <div id="calendar-view"></div>
+      </section>
+
+      <section id="view-notifications" class="view">
+        <div class="panel">
+          <div class="card-header">
+            <div>
+              <h2>Notifications</h2>
+              <p class="card-subtitle">Reminders, approvals, and club announcements are displayed here.</p>
+            </div>
+          </div>
+          <ul class="border-list" id="notification-list" style="margin-top: 16px;"></ul>
+        </div>
+      </section>
+
+      <section id="view-profile" class="view">
+        <div id="profile-content"></div>
+      </section>
+
+      <section id="view-admin" class="view">
+        <div id="admin-content"></div>
+      </section>
+    </main>
+
+    <div class="footer-note">
+      This demo app uses sample student data and supports joining events, managing clubs, calendar planning, and admin activity management.
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
+└── README.md</pre>
+        </section>
+
+        <section>
+            <h2>Features</h2>
+            <ul>
+                <li>Interactive input monitoring</li>
+                <li>Prime number utilities</li>
+                <li>Data analysis with pandas</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Documentation</h2>
+            <p>See <a href="https://github.com">GitHub Repository</a> for more details and source code.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Python Project. All rights reserved.</p>
+    </footer>
+</body>
+</html>
